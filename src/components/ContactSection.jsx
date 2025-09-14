@@ -98,7 +98,7 @@ export const ContactSection = () => {
 " target="_blank">
                   <Linkedin />
                 </a>
-                <a href="#" target="_blank">
+               <a href="#" target="_blank">
                   <Twitter />
                 </a>
                 <a href="#" target="_blank">
