@@ -22,7 +22,7 @@ export const HeroSection = () => {
 
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
             I'm a frontend developer passionate about building
-            modern,responsive, and user-friendly web applications. I specialize
+            modern, responsive, and user-friendly web applications. I specialize
             in turning ideas into interactive digital experiences using
             technologies like React, Tailwind CSS and JavaScript. I build
             interfaces that are both beautiful and functional.
